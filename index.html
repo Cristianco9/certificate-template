@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificado Académico</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            background: #fff;
+            color: #000;
+            padding: 40px;
+            max-width: 800px;
+            margin: auto;
+            border: 1px solid #000;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .header img {
+            width: 70px;
+            position: absolute;
+            left: 40px;
+            top: 40px;
+        }
+
+        h1 {
+            font-size: 16px;
+            text-transform: uppercase;
+            margin: 5px 0;
+        }
+
+        .certificado {
+            text-align: center;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+
+        .content {
+            font-size: 14px;
+            text-align: justify;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 13px;
+        }
+
+        .table th,
+        .table td {
+            border: 1px solid #000;
+            padding: 4px;
+            text-align: center;
+        }
+
+        .note {
+            font-size: 12px;
+            margin: 15px 0;
+            text-align: justify;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+        .signatures {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+        }
+
+        .sign {
+            text-align: center;
+            width: 45%;
+        }
+
+        .sign p {
+            margin: 2px 0;
+        }
+
+        @media print {
+            body {
+                border: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <picture class="logo-box">
+                <img class="ie-logo" src="" alt="IENCSH escudo">
+            </picture>
+        </div>
+        <div class="ie-data">
+            <p>Institución educativa</p>
+            <p>Nuestra Señora de Chiquinquirá</p>
+            <p>Reconocimiento por Resolución 4999 del 21 de noviembre de 2014</p>
+            <p>NIT: 891900837-2 DANE 176622000076</p>
+            <p>Roldanillo - Valle del Cauca</p>
+        </div>
+        <div class="headquarters-data">
+            <p>SEDE Principal</p>
+            <p>Dirección: Calle 4 # 5 - 38 Roldanillo</p>
+            <p>pagina web: www.iensch.edu.co</p>
+            <p>email: nuestraroldanillo@secvalledelcauca.gov.co</p>
+            <p>Fax: 2490075 - Tel 2298849</p>
+        </div>
+    </header>
+
+    <body>
+        <section class="certicate-data">
+            <h2 class="certificate-number">CERTIFICADO 203-22</h2>
+            <p class="certicate-law">
+                Institución Educativa Nuestra Señora de Chiquinquirá Roldanillo
+                Valle Reconocimiento por Resolución 4999 del 21 de noviembre de 2014
+                NIT: 891900837-2 DANE 176622000076
+            </p>
+            <h3 class="certicate-subtitle">CERTIFICAN</h3>
+            <p class="certicate-info">
+                Que: <strong>LAURA SOFIA RAMIREZ POSSO</strong>, identificada con documento número
+                <strong>1006290305</strong>, cursó y aprobó en este establecimiento educativo, los estudios
+                correspondientes
+                a los grados <strong>Quinto y Sexto</strong> durante los periodos académicos 2014 y 2015. Conforme al
+                Decreto 1290 del 11 Abril 2009.
+            </p>
+        </section>
+        <main class="main-container">
+            <section class="degree-info">
+                <h3 class="degree-info-student">RAMIREZ POSSO LAURA SOFIA Grado: Quinto, Grupo: 1, Código Matricula</h3>
+                <h3 class="degree-info-year">CONSOLIDADO DE CALIFICACIONES DEFINITIVAS DE PERIODO ACADÉMICO 2014</h3>
+                <table class="qualifications-table">
+                    <thead class="t-head">
+                        <tr class="t-head-row">
+                            <th class="t-head-subject">Área / Asignatura</th>
+                            <th class="t-head-column-ih">IH</th>
+                            <th class="t-head-column-def">DEF</th>
+                            <th class="t-head-column-v">Valoración</th>
+                            <th class="t-head-column-n">Nivelación</th>
+                        </tr>
+                    </thead>
+                    <tbody class="t-body">
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Inglés</td>
+                            <td class="t-body-column-ih">2</td>
+                            <td class="t-body-column-def">2.9</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n">3.5 Bs</td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Emprendimiento</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Lengua Castellana</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Matemáticas</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Tecnología e Informática</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Religiosa</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Física</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Ciencias sociales</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Disciplina y Comportamiento</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Artística</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Ética y Valores</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Ciencias Naturales y Educación Ambiental</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="note-1">
+                    <strong>NOTA:</strong> Realizó actividades de superación,
+                    según acta número 75 de diciembre 03 de 2014.
+                </p>
+                <p class="note-2">
+                    <strong>NOTA:</strong>
+                </p>
+            </section>
+            <section class="degree-info">
+                <h3 class="degree-info-student">RAMIREZ POSSO LAURA SOFIA Grado: Sexto, Grupo: 1, Código Matricula</h3>
+                <h3 class="degree-info-year">CONSOLIDADO DE CALIFICACIONES DEFINITIVAS DE PERIODO ACADÉMICO 2016</h3>
+                <table class="qualifications-table">
+                    <thead class="t-head">
+                        <tr class="t-head-row">
+                            <th class="t-head-subject">Área / Asignatura</th>
+                            <th class="t-head-column-ih">IH</th>
+                            <th class="t-head-column-def">DEF</th>
+                            <th class="t-head-column-v">Valoración</th>
+                            <th class="t-head-column-n">Nivelación</th>
+                        </tr>
+                    </thead>
+                    <tbody class="t-body">
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Inglés</td>
+                            <td class="t-body-column-ih">2</td>
+                            <td class="t-body-column-def">2.9</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n">3.5 Bs</td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Emprendimiento</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Lengua Castellana</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Matemáticas</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Tecnología e Informática</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Religiosa</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Física</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Ciencias sociales</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Disciplina y Comportamiento</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Artística</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Educación Ética y Valores</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                        <tr class="t-body-row">
+                            <td class="t-body-subject">Ciencias Naturales y Educación Ambiental</td>
+                            <td class="t-body-column-ih">5</td>
+                            <td class="t-body-column-def">3.7</td>
+                            <td class="t-body-column-v">Básico</td>
+                            <td class="t-body-column-n"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="note-1">
+                    <strong>NOTA:</strong> Realizó actividades de superación,
+                    según acta número 75 de diciembre 03 de 2014.
+                </p>
+                <p class="note-2">
+                    <strong>NOTA:</strong> Realizó actividades pedagógicas de promoción
+                    anticipada de estudiantes que reprobaron el año escolar 2016,
+                    según Directiva Ministerial # 29 de noviembre 16 de 2010, según
+                    acta número 83 del 31 de enero de 2017 Lengua Castellana 3.0
+                    <strong>(TRES PUNTO CERO)</strong>, Ingles 3.1 <strong>
+                        (TRES PUNTO UNO)</strong>.
+                </p>
+            </section>
+            <footer class="certicate-footer">
+                <p class="details">
+                    Este documento no necesita autenticación en Notaria (Decreto
+                    1024 de 1982), ni ser visado por el Delegado del Ministerio
+                    de Educación Nacional (Decreto 1789 de 1988).
+                </p>
+                <p class="details-value">
+                    Se anulan estampillas por valor de $34.200
+                </p>
+                <p class="details-date">
+                    Roldanillo, 25 de noviembre de 2022.
+                </p>
+                <div class="signatures">
+                    <div class="sign-rectora">
+                        <p>_________________________</p>
+                        <p><strong>Hna. Gloria Marcela Belgado Parada</strong></p>
+                        <p><strong>c.c 28148719 de Girón - Santander</strong></p>
+                        <p>Rectora</p>
+                    </div>
+                    <div class="sign-secretariat">
+                        <p>_________________________</p>
+                        <p><strong>Otoniel Millán García</strong></p>
+                        <p><strong> c.c 16548347 de Roldanillo - Valle</strong></p>
+                        <p>Secretario</p>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </body>
+</body>
+
+</html>
